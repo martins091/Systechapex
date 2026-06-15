@@ -17,10 +17,10 @@ const openSans = Open_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Atmosera Alliance | Technology Meets Climate Action",
+  title: "systechapex - AI-Driven Climate Solutions for a Resilient Future",
   description:
     "Building a climate-resilient future through technology, innovation, and community action. AI-driven climate solutions for a changing world.",
-  keywords: ["climate change", "climate tech", "AI solutions", "environmental action", "sustainability", "Atmosera Alliance"],
+  keywords: ["climate change", "climate tech", "AI solutions", "environmental action", "sustainability", "systechapex"],
   generator: "v0.app",
   icons: {
     icon: [
